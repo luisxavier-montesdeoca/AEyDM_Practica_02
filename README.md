@@ -11,14 +11,18 @@ python -m jupyterlab
 
 También se puede abrir el notebook con VS Code, seleccionando el mismo entorno de Python en el que se han instalado las dependencias.
 
-Abrir `PW2_E1_GROUP3B1.ipynb` o `PW2_E2_GROUP3B1.ipynb`, reiniciar el kernel y ejecutar todas las celdas en orden. Los cuadernos son independientes. El CSV incluido debe estar junto al notebook. La instalación de librerías se hace fuera de las celdas de análisis.
+Abrir `PW2_E1_GROUP3B1.ipynb` o `PW2_E2_GROUP3B1.ipynb`, reiniciar el kernel y ejecutar todas las celdas en orden. Los cuadernos son independientes. El CSV incluido debe estar junto al notebook. Tiempos aproximados: E1, unos segundos; E2, unos 3 minutos.
 
-El ejercicio 1 sigue los tres pasos del enunciado: preparación y EDA completos, partición/entrenamiento y evaluación. Compara siete regresiones simples, una referencia de media y alternativas univariantes codificadas. La selección usa entrenamiento; se incluyen validación repetida y una comprobación anidada. Las tablas y figuras se generan dentro del notebook, con salidas SVG y PNG.
+Las figuras se muestran en el notebook y se guardan además en `figuras/` como SVG (vectorial), para insertarlas en la memoria con nitidez a cualquier zoom.
 
-El ejercicio 2 compara dos grupos de atributos mediante SGD y Random Forest: seis configuraciones por técnica y grupo (24 experimentos), con MAE, MSE, RMSE, R² y MAPE. Incluye una exploración de 44 grupos, una auditoría anidada, sensibilidad a otras particiones y una comprobación cronológica. La búsqueda completa es costosa: en la comprobación realizada tardó unos 29 minutos; el tiempo depende del equipo.
+## Contenido
 
-Entorno comprobado: Python 3.13, NumPy 2.3.3, pandas 2.3.3 y scikit-learn 1.7.2. Las dependencias expresan rangos para no fijar todos los paquetes internos a una única máquina.
+**Ejercicio 1 (regresión simple).** EDA, siete regresiones simples (una por atributo candidato), selección por validación cruzada repetida en entrenamiento, intervalos de confianza de los coeficientes calculados a mano, comparación en prueba (MAE, RMSE, MSE) frente a una referencia de media, y las dos preguntas del enunciado con sus visualizaciones.
+
+**Ejercicio 2 (regresión múltiple).** EDA y relaciones entre atributos, selección hacia delante para generar dos conjuntos candidatos (A compacto con 4 atributos y B completo con 6), 6 configuraciones de SGD y 6 de Random Forest por conjunto (24 experimentos), comparación con MAE, RMSE, MSE, R² y MAPE, y las tres preguntas del enunciado, incluida una evaluación cronológica para la Pregunta 3.
+
+Entorno comprobado: Python 3.13 con pandas 2.3.3 / scikit-learn 1.7.2 y con pandas 3.0.5 / scikit-learn 1.9.1. Los resultados de Random Forest coinciden entre versiones; los de SGD pueden variar en los decimales, por lo que todo el grupo debería usar el mismo entorno para generar las cifras de la memoria.
 
 ## Entrega
 
-La memoria se elabora aparte, siguiendo las normas del enunciado. Las referencias deben incluir los enlaces a las conversaciones de IA utilizadas para desarrollar código. Los resultados se interpretan como evaluación interna sobre la muestra; no garantizan predicción de años futuros.
+La memoria se elabora aparte, siguiendo las normas del enunciado. Las referencias deben incluir los enlaces a las conversaciones de IA utilizadas para desarrollar el código. Todas las cifras, tablas y figuras de la memoria deben salir de una ejecución completa de los notebooks.

@@ -1,12 +1,11 @@
 # Python >= 3.11. Instalar en el mismo entorno del kernel.
+# Paquetes que importan los notebooks
 numpy>=2.3.3,<3
 pandas>=2.3.3,<4
 matplotlib>=3.10.6,<4
 seaborn>=0.13.2,<0.14
 scipy>=1.16.2,<2
 scikit-learn>=1.7.2,<2
-matplotlib-inline>=0.1.7,<1
+# Para abrir y ejecutar los notebooks
 ipykernel>=6.29,<8
 jupyterlab>=4,<5
-nbformat>=5.10,<6
-nbclient>=0.10,<1
